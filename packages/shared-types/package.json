@@ -1,0 +1,17 @@
+{
+  "name": "@sesame/shared-types",
+  "version": "1.0.0",
+  "description": "Types partagés entre le frontend et le backend de Sésame",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sesame",
+    "types",
+    "shared"
+  ],
+  "author": "Sésame Team",
+  "license": "MIT"
+}

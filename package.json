@@ -1,0 +1,17 @@
+{
+  "name": "sesame-monorepo",
+  "version": "1.0.0",
+  "description": "Sésame - Agent de Veille d'Emploi Automatisé",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=apps/web\" \"npm run dev --workspace=apps/api\"",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^6.5.1"
+  }
+}
